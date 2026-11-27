@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Dashboard"},{"path":"/analyze","title":"Analyze Resume"},{"path":"/results","title":"Analysis Results"},{"path":"/matcher","title":"Job Matcher"},{"path":"/builder","title":"Resume Builder"},{"path":"/history","title":"Analysis History"},{"path":"/insights","title":"Career Insights"},{"path":"/settings","title":"Settings"}]}
